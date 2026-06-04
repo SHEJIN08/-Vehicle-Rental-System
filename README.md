@@ -1,6 +1,6 @@
 # Vehicle Rental System API
 
-A modular backend application built with TypeScript, Express, and Object-Oriented Programming (OOP) principles.
+A modular backend application built with TypeScript, Express and Object-Oriented Programming (OOP) principles.
 
 ## Features
 - **Layered Architecture:** Controllers, Services and Repositories.
